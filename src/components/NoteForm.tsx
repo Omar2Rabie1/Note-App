@@ -4,7 +4,7 @@ import { zodResolver } from '@hookform/resolvers/zod';
 
 const NoteSchema = z.object({
 	title: z.string().min(5, 'Title is required').max(50, 'Max 50 chars'),
-	content: z.string().min(10, 'Content is required').max(300, 'Max 300 chars'),
+	content: z.string().min(10, 'Content is too small').max(300, 'Max 300 chars'),
 });
 
 type NoteFormValues = z.infer<typeof NoteSchema>;

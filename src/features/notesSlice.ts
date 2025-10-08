@@ -1,6 +1,8 @@
-import { Note } from '@/interfaces/Note.Interface';
-import { NotesState } from '@/interfaces/NotesState.interface';
-import { createAsyncThunk, createSlice, nanoid, PayloadAction, createAction } from '@reduxjs/toolkit';
+
+
+import { NotesState } from '../interfaces/NotesState.interface';
+import { Note } from '../interfaces/Note.Interface';
+import { createAsyncThunk, nanoid, createAction, createSlice, PayloadAction } from '@reduxjs/toolkit';
 
 const initialState: NotesState = {
 	items: JSON.parse(localStorage.getItem("savedNotes") || "[]"),
