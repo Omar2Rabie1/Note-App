@@ -1,24 +1,29 @@
-# Notes CRUD (Redux + RHF + Zod)
+# Notes CRUD
 
-## Scripts
+A small notes app: add, edit and delete notes, with a validated form and Redux Toolkit holding the state.
 
-- `npm install` – install deps
-- `npm run dev` – start dev server
-- `npm run build` – production build
-- `npm run preview` – preview production build
-
-## Tech
-
-- React + TypeScript (Vite)
-- Redux Toolkit
-- react-hook-form + zod
+**Live demo:** https://note-app-ashen-zeta.vercel.app
 
 ## Features
 
-- Add note via form with validation
-- Notes appear as cards with Edit/Delete
-- Edit reuses the same form with prefilled values
-- Delete removes the card
-- All actions mimic loading with timers
+- Add a note through a form validated with Zod
+- Notes render as cards with edit and delete actions
+- Editing reuses the same form with the note pre-filled
+- Loading states simulated with timers
 
+## Tech
 
+React, TypeScript, Vite, Redux Toolkit, react-hook-form, Zod, Tailwind CSS.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## What I practised here
+
+- A typed Redux slice with async-style actions
+- One Zod schema shared by the form and the store
+- Keeping form state local and list state in the store
